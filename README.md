@@ -1,2 +1,2 @@
-# Python-Assignment1
+# Python-Assignment
 Python assignment 
